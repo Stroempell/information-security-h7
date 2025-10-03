@@ -52,4 +52,6 @@ The hash means disobey.
 ## References
 - Karvinen 2025: https://terokarvinen.com/information-security/
 - Schneier 2015: Applied Cryptography: https://learning.oreilly.com/library/view/applied-cryptography-protocols/9781119096726/10_chap02.html#chap02-sec005
-- Karvinen 2022: Cracking Passwords with Hashcat: https://terokarvinen.com/2022/cracking-passwords-with-hashcat/Q
+- Karvinen 2022: Cracking Passwords with Hashcat: https://terokarvinen.com/2022/cracking-passwords-with-hashcat/
+
+
